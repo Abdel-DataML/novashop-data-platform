@@ -1,0 +1,25 @@
+# Secrets
+.env
+*.pem
+*.p8
+.pgpass
+
+# Fichiers générés
+logs/*
+!logs/.gitkeep
+backups/*
+!backups/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# dbt (dbt runs)
+dbt/target/
+dbt/logs/
+dbt/dbt_packages/
+
+# Système
+.DS_Store
+*:Zone.Identifier
